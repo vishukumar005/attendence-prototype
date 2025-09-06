@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <nav>
+    <h1>Student Dashboard</h1>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="student.html">Student</a></li>
+      <li><a href="faculty.html">Faculty</a></li>
+      <li><a href="admin.html">Admin</a></li>
+    </ul>
+  </nav>
+
+  <section>
+    <h2>Mark Attendance</h2>
+
+    <!-- QR Mock -->
+    <div class="card">
+      <h3>QR Code Mode</h3>
+      <input type="text" id="qrInput" placeholder="Enter QR code">
+      <button onclick="markAttendanceQR()">Submit</button>
+      <p id="qrResult"></p>
+    </div>
+
+    <!-- Face Mock -->
+    <div class="card">
+      <h3>Facial Recognition</h3>
+      <input type="file" id="faceUpload" accept="image/*">
+      <button onclick="verifyFace()">Verify</button>
+      <p id="faceResult"></p>
+    </div>
+
+    <!-- Biometric Mock -->
+    <div class="card">
+      <h3>Biometric Mode</h3>
+      <button onclick="mockBiometric()">Scan Fingerprint</button>
+      <p id="bioResult"></p>
+    </div>
+
+    <!-- Attendance Records -->
+    <div class="card">
+      <h3>Attendance Records</h3>
+      <table>
+        <tr><th>Date</th><th>Status</th></tr>
+        <tr><td>01-Sep</td><td>Present</td></tr>
+        <tr><td>02-Sep</td><td>Present</td></tr>
+        <tr><td>03-Sep</td><td>Absent</td></tr>
+      </table>
+    </div>
+  </section>
+</body>
+</html>

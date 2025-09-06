@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Faculty Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <nav>
+    <h1>Faculty Dashboard</h1>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="student.html">Student</a></li>
+      <li><a href="faculty.html">Faculty</a></li>
+      <li><a href="admin.html">Admin</a></li>
+    </ul>
+  </nav>
+
+  <section>
+    <h2>Class Control</h2>
+
+    <!-- Generate QR -->
+    <div class="card">
+      <h3>Generate QR Code</h3>
+      <button onclick="generateQR()">Generate</button>
+      <p id="qrCode"></p>
+    </div>
+
+    <!-- Attendance List -->
+    <div class="card">
+      <h3>Today's Attendance</h3>
+      <ul id="attendanceList">
+        <li>John ✅</li>
+        <li>Mary ✅</li>
+        <li>Ravi ❌</li>
+      </ul>
+    </div>
+  </section>
+</body>
+</html>
